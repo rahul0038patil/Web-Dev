@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This page belong to <%= username %></h1>
+    <button>Follow  </button>
+    <button>Message</button>
+
+    <h2>The Followers List is :</h2>
+    <li>
+        <% for(name of followers){ %>
+            <li><%= name %></li>
+        <% } %>
+    </li>
+</body>
+</html>
